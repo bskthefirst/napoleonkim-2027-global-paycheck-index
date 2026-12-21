@@ -1,0 +1,19 @@
+rank,id,city,country,region,currency,benchmark_gross_usd,effective_tax_pct,monthly_net_usd,real_hourly_usd,central_1br_rent_usd,non_rent_living_usd,rent_work_hours_per_month,rent_share_of_net_pct,monthly_surplus_usd,rent_squeeze_score
+1,austin,"Austin","United States",us,USD,98000,21.6,6403,36.94,1720,1420,46.6,27,3263,96
+2,seattle,"Seattle","United States",us,USD,114000,22.8,7334,42.31,2280,1560,53.9,31,3494,96
+3,busan,"Busan","South Korea",asia,KRW,43000,16.5,2992,17.26,540,840,31.3,18,1612,96
+4,zurich,"Zurich","Switzerland",europe,CHF,126000,23.4,8043,46.4,2740,1980,59.1,34,3323,95
+5,seoul,"Seoul","South Korea",asia,KRW,54000,18.8,3654,21.08,880,980,41.7,24,1794,91
+6,osaka,"Osaka","Japan",asia,JPY,44000,22.8,2831,16.33,650,830,39.8,23,1351,88
+7,taipei,"Taipei","Taiwan",asia,TWD,39000,14.2,2789,16.09,710,780,44.1,25,1299,86
+8,tokyo,"Tokyo","Japan",asia,JPY,52000,24.4,3276,18.9,960,920,50.8,29,1396,82
+9,chicago,"Chicago","United States",us,USD,94000,26.2,5781,33.35,2120,1460,63.6,37,2201,81
+10,sf,"San Francisco","United States",us,USD,132000,31.8,7502,43.28,3180,1700,73.5,42,2622,80
+11,singapore,"Singapore","Singapore",asia,SGD,82000,13.5,5911,34.1,2450,1380,71.8,41,2081,76
+12,miami,"Miami","United States",us,USD,88000,20.8,5808,33.51,2540,1520,75.8,44,1748,70
+13,la,"Los Angeles","United States",us,USD,102000,29.4,6001,34.62,2650,1620,76.5,44,1731,70
+14,sydney,"Sydney","Australia",other,AUD,79000,26.8,4819,27.8,2140,1390,77,44,1289,66
+15,toronto,"Toronto","Canada",other,CAD,72000,27.9,4326,24.96,1840,1280,73.7,43,1206,66
+16,berlin,"Berlin","Germany",europe,EUR,68000,38.6,3479,20.07,1420,1160,70.8,41,899,65
+17,nyc,"New York City","United States",us,USD,118000,31.2,6765,39.03,3350,1750,85.8,50,1665,63
+18,london,"London","United Kingdom",europe,GBP,78000,29.5,4583,26.44,2520,1420,95.3,55,643,48
