@@ -8,7 +8,8 @@
     "canonicalUrl": "https://napoleonkim.com/data/",
     "jsonUrl": "https://napoleonkim.com/data/2027-global-paycheck-index.json",
     "csvUrl": "https://napoleonkim.com/data/2027-global-paycheck-index.csv",
-    "methodology": "Benchmarks a single mid-career urban professional across 18 global metros using 2027 statutory single-filer income tax + mandatory social insurance rates, central 1-bedroom apartment median rents, and core monthly non-rent living costs (groceries, transit, utilities, mobile). Real hourly net pay assumes 2,080 annual work hours; Rent-Work Hours = Monthly 1BR Rent / Real Hourly Net Pay."
+    "methodology": "Models a single mid-career worker in each of 18 cities. Gross pay, effective deductions, central one-bedroom rent, non-rent costs and exchange rates are scenario inputs. Hourly take-home pay equals annual take-home pay divided by 2,080 paid hours. Rent work hours equal monthly rent divided by that hourly pay.",
+    "benchmarkNotesUrl": "https://napoleonkim.com/data/#benchmark-inputs"
   },
   "count": 18,
   "cities": [
