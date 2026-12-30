@@ -1,7 +1,9 @@
 # 2027 Napoleon Kim Global Paycheck & Rent-Squeeze Index (Open Dataset)
 
-Open, reproducible benchmark measuring **real after-tax take-home pay**, **central 1-bedroom rent**, **Rent-Work Hours**, **monthly post-living cash surplus**, and the **Rent-Squeeze Score (0–100)** for a single mid-career urban professional across **18 global metros** in 2027.
+Open dataset for a modeled single mid-career worker in 18 cities. The 2027 edition compares take-home pay, central one-bedroom rent, hours worked to cover rent and monthly surplus under stated assumptions.
 
+- [Compare a month of rent in New York, Seoul and Tokyo](https://napoleonkim.com/articles/rent-work-hours-new-york-seoul-tokyo/?utm_source=github_dataset&utm_medium=referral&utm_campaign=rent_workdays_3cities)
+- [Calculate how many hours you work to pay rent](https://napoleonkim.com/play/rent-work-hours/?utm_source=github_dataset&utm_medium=referral&utm_campaign=rent_workdays_3cities)
 - **Interactive Data Explorer (EN / 한 / 日):** https://napoleonkim.com/data/
 - **Direct CSV Download (CORS `*`):** https://napoleonkim.com/data/2027-global-paycheck-index.csv
 - **Direct JSON Download (CORS `*`):** https://napoleonkim.com/data/2027-global-paycheck-index.json
@@ -61,7 +63,7 @@ print(df.sort_values("rent_work_hours_per_month", ascending=False)[["city", "ren
 
 ## Methodology & Column Schema
 
-Each metro benchmarks a **single mid-career urban professional** using 2027 statutory single-filer income tax + mandatory social insurance rates, central 1-bedroom median rent, and core non-rent monthly living expenses (groceries, transit, utilities, mobile).
+The pay, effective deductions, rent, expenses and exchange rates in 2027.1 are scenario inputs. The modeled rents for New York, Seoul and Tokyo lack market observation dates and published primary source records. See the [canonical input and source notes](https://napoleonkim.com/data/#benchmark-inputs) for assumptions, exclusions and the correction history. The edition was published in December 2026.
 
 - `annual_net_usd = benchmark_gross_usd * (1 - effective_tax_pct / 100)`
 - `real_hourly_usd = annual_net_usd / 2080`
