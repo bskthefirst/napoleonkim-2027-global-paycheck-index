@@ -1,359 +1,864 @@
 {
   "dataset": {
     "name": "2027 Napoleon Kim Global Paycheck & Rent-Squeeze Index",
-    "version": "2027.1",
-    "publishedDate": "2026-12-21",
+    "version": "2027.2",
+    "publishedDate": "2026-12-31",
     "license": "CC-BY-4.0",
-    "publisher": "Napoleon Kim Research Desk",
+    "publisher": "Napoleon Kim",
     "canonicalUrl": "https://napoleonkim.com/data/",
     "jsonUrl": "https://napoleonkim.com/data/2027-global-paycheck-index.json",
     "csvUrl": "https://napoleonkim.com/data/2027-global-paycheck-index.csv",
-    "methodology": "Models a single mid-career worker in each of 18 cities. Gross pay, effective deductions, central one-bedroom rent, non-rent costs and exchange rates are scenario inputs. Hourly take-home pay equals annual take-home pay divided by 2,080 paid hours. Rent work hours equal monthly rent divided by that hourly pay.",
-    "benchmarkNotesUrl": "https://napoleonkim.com/data/#benchmark-inputs"
+    "benchmarkNotesUrl": "https://napoleonkim.com/data/#benchmark-inputs",
+    "methodology": "Edition 2027.2 ranks measured cities by hours of take-home pay needed for one month of the canonical rent. Rent, benchmark pay, deductions, and exchange rates for measured cities cite a dated official source. Non-rent living costs remain scenario inputs, so monthly surplus and the squeeze score are scenario results. Cities without a verified rent, pay, tax, or FX input stay visible as labeled scenarios and are excluded from the measured rank. Hourly take-home pay equals annual take-home pay divided by 2,080 hours."
   },
   "count": 18,
   "cities": [
     {
-      "rank": 1,
+      "measuredRank": 1,
+      "evidenceStatus": "measured",
+      "id": "busan",
+      "city": "Busan",
+      "country": "South Korea",
+      "region": "asia",
+      "currency": "KRW",
+      "fxPerUsd": 1333.06,
+      "rentLocal": 688953,
+      "benchmarkGrossUsd": 33676,
+      "effectiveTaxPct": 15.3,
+      "monthlyNetUsd": 2378,
+      "realHourlyUsd": 13.72,
+      "canonicalRentUsd": 517,
+      "central1brRentUsd": 517,
+      "nonRentLivingUsd": 840,
+      "rentWorkHoursPerMonth": 37.7,
+      "rentShareOfNetPct": 22,
+      "monthlySurplusUsd": 1021,
+      "rentSqueezeScore": 86,
+      "sources": {
+        "rent": {
+          "name": "Korea Real Estate Board R-ONE average monthly rent",
+          "url": "https://www.reb.or.kr/r-one/openapi/SttsApiTblData.do?STATBL_ID=A_2024_00034&DTACYCLE_CD=MM&START_WRTTIME=202611&END_WRTTIME=202611&CLS_ID=500011&Type=json",
+          "observed": "2026-11",
+          "represents": "Busan average monthly rent of 688.953 thousand won for all housing types. Rounded to 688,953 won. This is not a one-bedroom-only median."
+        },
+        "pay": {
+          "name": "Ministry of Employment and Labor regional wage survey",
+          "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20022",
+          "observed": "2026-04",
+          "represents": "Busan regular-employee average monthly total wage of 3,741,000 won, annualized times 12. Released 30 September 2026."
+        },
+        "tax": {
+          "name": "National Pension Service, NHIS long-term care decree, and MOEL unemployment-insurance rate",
+          "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0016M0.do",
+          "observed": "2027-01",
+          "represents": "2027 employee pension 5.00%, health insurance 7.19%, long-term care 0.9948% of pay, and employee unemployment insurance 1.0%. Income tax uses the site Korea payroll model."
+        },
+        "fx": {
+          "name": "Federal Reserve H.10 foreign exchange rates",
+          "url": "https://www.federalreserve.gov/releases/H10/Current/",
+          "observed": "2026-12-24",
+          "represents": "Noon buying rates. USD per foreign currency for AUD, EUR, and GBP; foreign currency per USD otherwise."
+        }
+      },
+      "scenarioNote": null
+    },
+    {
+      "measuredRank": 2,
+      "evidenceStatus": "measured",
       "id": "austin",
       "city": "Austin",
       "country": "United States",
       "region": "us",
       "currency": "USD",
       "fxPerUsd": 1,
-      "benchmarkGrossUsd": 98000,
-      "effectiveTaxPct": 21.6,
-      "monthlyNetUsd": 6403,
-      "realHourlyUsd": 36.94,
-      "central1brRentUsd": 1720,
+      "rentLocal": 1530,
+      "benchmarkGrossUsd": 93037,
+      "effectiveTaxPct": 20.2,
+      "monthlyNetUsd": 6190,
+      "realHourlyUsd": 35.71,
+      "canonicalRentUsd": 1530,
+      "central1brRentUsd": 1530,
       "nonRentLivingUsd": 1420,
-      "rentWorkHoursPerMonth": 46.6,
-      "rentShareOfNetPct": 27,
-      "monthlySurplusUsd": 3263,
-      "rentSqueezeScore": 96
+      "rentWorkHoursPerMonth": 42.8,
+      "rentShareOfNetPct": 25,
+      "monthlySurplusUsd": 3240,
+      "rentSqueezeScore": 96,
+      "sources": {
+        "rent": {
+          "name": "HUD Fair Market Rents FY2027",
+          "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+          "observed": "2026-10-01",
+          "represents": "Austin-Round Rock-San Marcos, TX MSA one-bedroom Fair Market Rent, 40th percentile gross rent including a utility allowance."
+        },
+        "pay": {
+          "name": "BLS Quarterly Census of Employment and Wages",
+          "url": "https://data.bls.gov/cew/data/api/2025/a/area/C1242.csv",
+          "observed": "2025",
+          "represents": "Austin-Round Rock, TX average annual pay, all ownerships and industries."
+        },
+        "tax": {
+          "name": "IRS Rev. Proc. 2025-32 and the site US payroll model",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "observed": "2026",
+          "represents": "Single-filer federal income tax, Social Security, and Medicare, plus the modeled state or local schedule for that metro. Effective rate equals modeled deductions divided by QCEW average annual pay."
+        },
+        "fx": null
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 2,
+      "measuredRank": 3,
+      "evidenceStatus": "measured",
       "id": "seattle",
       "city": "Seattle",
       "country": "United States",
       "region": "us",
       "currency": "USD",
       "fxPerUsd": 1,
-      "benchmarkGrossUsd": 114000,
+      "rentLocal": 2180,
+      "benchmarkGrossUsd": 119048,
       "effectiveTaxPct": 22.8,
-      "monthlyNetUsd": 7334,
-      "realHourlyUsd": 42.31,
-      "central1brRentUsd": 2280,
+      "monthlyNetUsd": 7657,
+      "realHourlyUsd": 44.18,
+      "canonicalRentUsd": 2180,
+      "central1brRentUsd": 2180,
       "nonRentLivingUsd": 1560,
-      "rentWorkHoursPerMonth": 53.9,
-      "rentShareOfNetPct": 31,
-      "monthlySurplusUsd": 3494,
-      "rentSqueezeScore": 96
+      "rentWorkHoursPerMonth": 49.3,
+      "rentShareOfNetPct": 28,
+      "monthlySurplusUsd": 3917,
+      "rentSqueezeScore": 96,
+      "sources": {
+        "rent": {
+          "name": "HUD Fair Market Rents FY2027",
+          "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+          "observed": "2026-10-01",
+          "represents": "Seattle-Bellevue, WA HUD Metro FMR Area one-bedroom Fair Market Rent. A FY2027 reevaluation request was filed; the published FY2027 rent remains in effect."
+        },
+        "pay": {
+          "name": "BLS Quarterly Census of Employment and Wages",
+          "url": "https://data.bls.gov/cew/data/api/2025/a/area/C4266.csv",
+          "observed": "2025",
+          "represents": "Seattle-Tacoma-Bellevue, WA average annual pay, all ownerships and industries."
+        },
+        "tax": {
+          "name": "IRS Rev. Proc. 2025-32 and the site US payroll model",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "observed": "2026",
+          "represents": "Single-filer federal income tax, Social Security, and Medicare, plus the modeled state or local schedule for that metro. Effective rate equals modeled deductions divided by QCEW average annual pay."
+        },
+        "fx": null
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 3,
-      "id": "busan",
-      "city": "Busan",
-      "country": "South Korea",
-      "region": "asia",
-      "currency": "KRW",
-      "fxPerUsd": 1380,
-      "benchmarkGrossUsd": 43000,
-      "effectiveTaxPct": 16.5,
-      "monthlyNetUsd": 2992,
-      "realHourlyUsd": 17.26,
-      "central1brRentUsd": 540,
-      "nonRentLivingUsd": 840,
-      "rentWorkHoursPerMonth": 31.3,
-      "rentShareOfNetPct": 18,
-      "monthlySurplusUsd": 1612,
-      "rentSqueezeScore": 96
-    },
-    {
-      "rank": 4,
-      "id": "zurich",
-      "city": "Zurich",
-      "country": "Switzerland",
-      "region": "europe",
-      "currency": "CHF",
-      "fxPerUsd": 0.88,
-      "benchmarkGrossUsd": 126000,
-      "effectiveTaxPct": 23.4,
-      "monthlyNetUsd": 8043,
-      "realHourlyUsd": 46.4,
-      "central1brRentUsd": 2740,
-      "nonRentLivingUsd": 1980,
-      "rentWorkHoursPerMonth": 59.1,
-      "rentShareOfNetPct": 34,
-      "monthlySurplusUsd": 3323,
-      "rentSqueezeScore": 95
-    },
-    {
-      "rank": 5,
-      "id": "seoul",
-      "city": "Seoul",
-      "country": "South Korea",
-      "region": "asia",
-      "currency": "KRW",
-      "fxPerUsd": 1380,
-      "benchmarkGrossUsd": 54000,
-      "effectiveTaxPct": 18.8,
-      "monthlyNetUsd": 3654,
-      "realHourlyUsd": 21.08,
-      "central1brRentUsd": 880,
-      "nonRentLivingUsd": 980,
-      "rentWorkHoursPerMonth": 41.7,
-      "rentShareOfNetPct": 24,
-      "monthlySurplusUsd": 1794,
-      "rentSqueezeScore": 91
-    },
-    {
-      "rank": 6,
-      "id": "osaka",
-      "city": "Osaka",
-      "country": "Japan",
-      "region": "asia",
-      "currency": "JPY",
-      "fxPerUsd": 150,
-      "benchmarkGrossUsd": 44000,
-      "effectiveTaxPct": 22.8,
-      "monthlyNetUsd": 2831,
-      "realHourlyUsd": 16.33,
-      "central1brRentUsd": 650,
-      "nonRentLivingUsd": 830,
-      "rentWorkHoursPerMonth": 39.8,
-      "rentShareOfNetPct": 23,
-      "monthlySurplusUsd": 1351,
-      "rentSqueezeScore": 88
-    },
-    {
-      "rank": 7,
-      "id": "taipei",
-      "city": "Taipei",
-      "country": "Taiwan",
-      "region": "asia",
-      "currency": "TWD",
-      "fxPerUsd": 32,
-      "benchmarkGrossUsd": 39000,
-      "effectiveTaxPct": 14.2,
-      "monthlyNetUsd": 2789,
-      "realHourlyUsd": 16.09,
-      "central1brRentUsd": 710,
-      "nonRentLivingUsd": 780,
-      "rentWorkHoursPerMonth": 44.1,
-      "rentShareOfNetPct": 25,
-      "monthlySurplusUsd": 1299,
-      "rentSqueezeScore": 86
-    },
-    {
-      "rank": 8,
-      "id": "tokyo",
-      "city": "Tokyo",
-      "country": "Japan",
-      "region": "asia",
-      "currency": "JPY",
-      "fxPerUsd": 150,
-      "benchmarkGrossUsd": 52000,
-      "effectiveTaxPct": 24.4,
-      "monthlyNetUsd": 3276,
-      "realHourlyUsd": 18.9,
-      "central1brRentUsd": 960,
-      "nonRentLivingUsd": 920,
-      "rentWorkHoursPerMonth": 50.8,
-      "rentShareOfNetPct": 29,
-      "monthlySurplusUsd": 1396,
-      "rentSqueezeScore": 82
-    },
-    {
-      "rank": 9,
+      "measuredRank": 4,
+      "evidenceStatus": "measured",
       "id": "chicago",
       "city": "Chicago",
       "country": "United States",
       "region": "us",
       "currency": "USD",
       "fxPerUsd": 1,
-      "benchmarkGrossUsd": 94000,
-      "effectiveTaxPct": 26.2,
-      "monthlyNetUsd": 5781,
-      "realHourlyUsd": 33.35,
-      "central1brRentUsd": 2120,
+      "rentLocal": 1780,
+      "benchmarkGrossUsd": 83498,
+      "effectiveTaxPct": 23.9,
+      "monthlyNetUsd": 5298,
+      "realHourlyUsd": 30.57,
+      "canonicalRentUsd": 1780,
+      "central1brRentUsd": 1780,
       "nonRentLivingUsd": 1460,
-      "rentWorkHoursPerMonth": 63.6,
-      "rentShareOfNetPct": 37,
-      "monthlySurplusUsd": 2201,
-      "rentSqueezeScore": 81
+      "rentWorkHoursPerMonth": 58.2,
+      "rentShareOfNetPct": 34,
+      "monthlySurplusUsd": 2058,
+      "rentSqueezeScore": 83,
+      "sources": {
+        "rent": {
+          "name": "HUD Fair Market Rents FY2027",
+          "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+          "observed": "2026-10-01",
+          "represents": "Chicago-Joliet-Naperville, IL HUD Metro FMR Area one-bedroom Fair Market Rent."
+        },
+        "pay": {
+          "name": "BLS Quarterly Census of Employment and Wages",
+          "url": "https://data.bls.gov/cew/data/api/2025/a/area/C1698.csv",
+          "observed": "2025",
+          "represents": "Chicago-Naperville-Elgin, IL-IN-WI average annual pay, all ownerships and industries."
+        },
+        "tax": {
+          "name": "IRS Rev. Proc. 2025-32 and the site US payroll model",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "observed": "2026",
+          "represents": "Single-filer federal income tax, Social Security, and Medicare, plus the modeled state or local schedule for that metro. Effective rate equals modeled deductions divided by QCEW average annual pay."
+        },
+        "fx": null
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 10,
+      "measuredRank": 5,
+      "evidenceStatus": "measured",
+      "id": "seoul",
+      "city": "Seoul",
+      "country": "South Korea",
+      "region": "asia",
+      "currency": "KRW",
+      "fxPerUsd": 1333.06,
+      "rentLocal": 1358254,
+      "benchmarkGrossUsd": 43677,
+      "effectiveTaxPct": 17.3,
+      "monthlyNetUsd": 3011,
+      "realHourlyUsd": 17.37,
+      "canonicalRentUsd": 1019,
+      "central1brRentUsd": 1019,
+      "nonRentLivingUsd": 980,
+      "rentWorkHoursPerMonth": 58.7,
+      "rentShareOfNetPct": 34,
+      "monthlySurplusUsd": 1012,
+      "rentSqueezeScore": 74,
+      "sources": {
+        "rent": {
+          "name": "Korea Real Estate Board R-ONE average monthly rent",
+          "url": "https://www.reb.or.kr/r-one/openapi/SttsApiTblData.do?STATBL_ID=A_2024_00034&DTACYCLE_CD=MM&START_WRTTIME=202611&END_WRTTIME=202611&CLS_ID=500008&Type=json",
+          "observed": "2026-11",
+          "represents": "Seoul average monthly rent of 1,358.254 thousand won for all housing types. Rounded to 1,358,254 won. This is not a one-bedroom-only median."
+        },
+        "pay": {
+          "name": "Ministry of Employment and Labor regional wage survey",
+          "url": "https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20022",
+          "observed": "2026-04",
+          "represents": "Seoul regular-employee average monthly total wage of 4,852,000 won, annualized times 12. Released 30 September 2026."
+        },
+        "tax": {
+          "name": "National Pension Service, NHIS long-term care decree, and MOEL unemployment-insurance rate",
+          "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0016M0.do",
+          "observed": "2027-01",
+          "represents": "2027 employee pension 5.00% with a 6,590,000 won ceiling, health insurance 7.19%, long-term care 0.9948% of pay, and employee unemployment insurance 1.0%. Income tax uses the site Korea payroll model. Long-term care: https://www.nhis.or.kr/lm/lmxsrv/law/lawLinkContentView.do?LINKCODE=c000400000&SEQ=31. Unemployment insurance: https://moel.go.kr/news/enews/report/enewsView.do?news_seq=20490"
+        },
+        "fx": {
+          "name": "Federal Reserve H.10 foreign exchange rates",
+          "url": "https://www.federalreserve.gov/releases/H10/Current/",
+          "observed": "2026-12-24",
+          "represents": "Noon buying rates. USD per foreign currency for AUD, EUR, and GBP; foreign currency per USD otherwise."
+        }
+      },
+      "scenarioNote": null
+    },
+    {
+      "measuredRank": 6,
+      "evidenceStatus": "measured",
       "id": "sf",
       "city": "San Francisco",
       "country": "United States",
       "region": "us",
       "currency": "USD",
       "fxPerUsd": 1,
-      "benchmarkGrossUsd": 132000,
-      "effectiveTaxPct": 31.8,
-      "monthlyNetUsd": 7502,
-      "realHourlyUsd": 43.28,
-      "central1brRentUsd": 3180,
+      "rentLocal": 3003,
+      "benchmarkGrossUsd": 146453,
+      "effectiveTaxPct": 31.6,
+      "monthlyNetUsd": 8353,
+      "realHourlyUsd": 48.19,
+      "canonicalRentUsd": 3003,
+      "central1brRentUsd": 3003,
       "nonRentLivingUsd": 1700,
-      "rentWorkHoursPerMonth": 73.5,
-      "rentShareOfNetPct": 42,
-      "monthlySurplusUsd": 2622,
-      "rentSqueezeScore": 80
+      "rentWorkHoursPerMonth": 62.3,
+      "rentShareOfNetPct": 36,
+      "monthlySurplusUsd": 3650,
+      "rentSqueezeScore": 95,
+      "sources": {
+        "rent": {
+          "name": "HUD Fair Market Rents FY2027",
+          "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+          "observed": "2026-10-01",
+          "represents": "San Francisco, CA HUD Metro FMR Area one-bedroom Fair Market Rent. A FY2027 reevaluation request was filed; the published FY2027 rent remains in effect."
+        },
+        "pay": {
+          "name": "BLS Quarterly Census of Employment and Wages",
+          "url": "https://data.bls.gov/cew/data/api/2025/a/area/C4186.csv",
+          "observed": "2025",
+          "represents": "San Francisco-Oakland-Hayward, CA average annual pay, all ownerships and industries."
+        },
+        "tax": {
+          "name": "IRS Rev. Proc. 2025-32 and the site US payroll model",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "observed": "2026",
+          "represents": "Single-filer federal income tax, Social Security, and Medicare, plus the modeled state or local schedule for that metro. Effective rate equals modeled deductions divided by QCEW average annual pay."
+        },
+        "fx": null
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 11,
-      "id": "singapore",
-      "city": "Singapore",
-      "country": "Singapore",
-      "region": "asia",
-      "currency": "SGD",
-      "fxPerUsd": 1.33,
-      "benchmarkGrossUsd": 82000,
-      "effectiveTaxPct": 13.5,
-      "monthlyNetUsd": 5911,
-      "realHourlyUsd": 34.1,
-      "central1brRentUsd": 2450,
-      "nonRentLivingUsd": 1380,
-      "rentWorkHoursPerMonth": 71.8,
-      "rentShareOfNetPct": 41,
-      "monthlySurplusUsd": 2081,
-      "rentSqueezeScore": 76
+      "measuredRank": 7,
+      "evidenceStatus": "measured",
+      "id": "toronto",
+      "city": "Toronto",
+      "country": "Canada",
+      "region": "other",
+      "currency": "CAD",
+      "fxPerUsd": 1.4339,
+      "rentLocal": 1748,
+      "benchmarkGrossUsd": 52026,
+      "effectiveTaxPct": 25.8,
+      "monthlyNetUsd": 3217,
+      "realHourlyUsd": 18.56,
+      "canonicalRentUsd": 1219,
+      "central1brRentUsd": 1219,
+      "nonRentLivingUsd": 1280,
+      "rentWorkHoursPerMonth": 65.7,
+      "rentShareOfNetPct": 38,
+      "monthlySurplusUsd": 718,
+      "rentSqueezeScore": 67,
+      "sources": {
+        "rent": {
+          "name": "CMHC Rental Market Survey 2026",
+          "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/professional/housing-markets-data-and-research/housing-data-tables/rental-market/rental-market-report-data-tables/2026/rmr-toronto-2026-en.xlsx",
+          "observed": "2026-10",
+          "represents": "Toronto CMA private-apartment one-bedroom average rent of $1,748 in October 2026."
+        },
+        "pay": {
+          "name": "Statistics Canada table 11-10-0240-01",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024001",
+          "observed": "2024",
+          "represents": "Toronto CMA median employment income for full-year full-time workers, 2024 constant dollars. Released 29 April 2026."
+        },
+        "tax": {
+          "name": "CRA 2026 federal and Ontario tax rates",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+          "observed": "2026-01-01",
+          "represents": "2026 federal and Ontario brackets, federal basic personal amount $16,452, Ontario basic personal amount $12,989, Ontario health premium, employee CPP 5.95% up to $74,600, and employee EI 1.63% up to $68,900."
+        },
+        "fx": {
+          "name": "Federal Reserve H.10 foreign exchange rates",
+          "url": "https://www.federalreserve.gov/releases/H10/Current/",
+          "observed": "2026-12-24",
+          "represents": "Noon buying rates. USD per foreign currency for AUD, EUR, and GBP; foreign currency per USD otherwise."
+        }
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 12,
+      "measuredRank": 8,
+      "evidenceStatus": "measured",
       "id": "miami",
       "city": "Miami",
       "country": "United States",
       "region": "us",
       "currency": "USD",
       "fxPerUsd": 1,
-      "benchmarkGrossUsd": 88000,
-      "effectiveTaxPct": 20.8,
-      "monthlyNetUsd": 5808,
-      "realHourlyUsd": 33.51,
-      "central1brRentUsd": 2540,
+      "rentLocal": 2121,
+      "benchmarkGrossUsd": 79663,
+      "effectiveTaxPct": 18.6,
+      "monthlyNetUsd": 5406,
+      "realHourlyUsd": 31.19,
+      "canonicalRentUsd": 2121,
+      "central1brRentUsd": 2121,
       "nonRentLivingUsd": 1520,
-      "rentWorkHoursPerMonth": 75.8,
-      "rentShareOfNetPct": 44,
-      "monthlySurplusUsd": 1748,
-      "rentSqueezeScore": 70
+      "rentWorkHoursPerMonth": 68,
+      "rentShareOfNetPct": 39,
+      "monthlySurplusUsd": 1765,
+      "rentSqueezeScore": 75,
+      "sources": {
+        "rent": {
+          "name": "HUD Fair Market Rents FY2027",
+          "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+          "observed": "2026-10-01",
+          "represents": "Miami-Miami Beach-Kendall, FL HUD Metro FMR Area one-bedroom Fair Market Rent."
+        },
+        "pay": {
+          "name": "BLS Quarterly Census of Employment and Wages",
+          "url": "https://data.bls.gov/cew/data/api/2025/a/area/C3310.csv",
+          "observed": "2025",
+          "represents": "Miami-Fort Lauderdale-West Palm Beach, FL average annual pay, all ownerships and industries."
+        },
+        "tax": {
+          "name": "IRS Rev. Proc. 2025-32 and the site US payroll model",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "observed": "2026",
+          "represents": "Single-filer federal income tax, Social Security, and Medicare, plus the modeled state or local schedule for that metro. Effective rate equals modeled deductions divided by QCEW average annual pay."
+        },
+        "fx": null
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 13,
-      "id": "la",
-      "city": "Los Angeles",
-      "country": "United States",
-      "region": "us",
-      "currency": "USD",
-      "fxPerUsd": 1,
-      "benchmarkGrossUsd": 102000,
-      "effectiveTaxPct": 29.4,
-      "monthlyNetUsd": 6001,
-      "realHourlyUsd": 34.62,
-      "central1brRentUsd": 2650,
-      "nonRentLivingUsd": 1620,
-      "rentWorkHoursPerMonth": 76.5,
-      "rentShareOfNetPct": 44,
-      "monthlySurplusUsd": 1731,
-      "rentSqueezeScore": 70
-    },
-    {
-      "rank": 14,
+      "measuredRank": 9,
+      "evidenceStatus": "measured",
       "id": "sydney",
       "city": "Sydney",
       "country": "Australia",
       "region": "other",
       "currency": "AUD",
-      "fxPerUsd": 1.52,
-      "benchmarkGrossUsd": 79000,
-      "effectiveTaxPct": 26.8,
-      "monthlyNetUsd": 4819,
-      "realHourlyUsd": 27.8,
-      "central1brRentUsd": 2140,
+      "fxPerUsd": 1.5325670498084292,
+      "rentLocal": 3033,
+      "benchmarkGrossUsd": 71552,
+      "effectiveTaxPct": 23.4,
+      "monthlyNetUsd": 4570,
+      "realHourlyUsd": 26.37,
+      "canonicalRentUsd": 1979,
+      "central1brRentUsd": 1979,
       "nonRentLivingUsd": 1390,
-      "rentWorkHoursPerMonth": 77,
-      "rentShareOfNetPct": 44,
-      "monthlySurplusUsd": 1289,
-      "rentSqueezeScore": 66
-    },
-    {
-      "rank": 15,
-      "id": "toronto",
-      "city": "Toronto",
-      "country": "Canada",
-      "region": "other",
-      "currency": "CAD",
-      "fxPerUsd": 1.38,
-      "benchmarkGrossUsd": 72000,
-      "effectiveTaxPct": 27.9,
-      "monthlyNetUsd": 4326,
-      "realHourlyUsd": 24.96,
-      "central1brRentUsd": 1840,
-      "nonRentLivingUsd": 1280,
-      "rentWorkHoursPerMonth": 73.7,
+      "rentWorkHoursPerMonth": 75,
       "rentShareOfNetPct": 43,
-      "monthlySurplusUsd": 1206,
-      "rentSqueezeScore": 66
+      "monthlySurplusUsd": 1201,
+      "rentSqueezeScore": 66,
+      "sources": {
+        "rent": {
+          "name": "NSW Department of Communities and Justice rent tables",
+          "url": "https://dcj.nsw.gov.au/documents/about-us/families-and-communities-statistics/housing-and-rent-sales/rent-tables-september-2026-quarter.xlsx",
+          "observed": "2026-09",
+          "represents": "Greater Sydney one-bedroom median weekly rent for new bonds, converted to a month as weekly rent times 52/12."
+        },
+        "pay": {
+          "name": "ABS Average Weekly Earnings, May 2026",
+          "url": "https://www.abs.gov.au/statistics/labour/earnings-and-working-conditions/average-weekly-earnings-australia/latest-release",
+          "observed": "2026-05",
+          "represents": "New South Wales full-time adult average weekly ordinary-time earnings, annualized times 52. This is a state figure, not a Greater Sydney employee median."
+        },
+        "tax": {
+          "name": "ATO resident tax rates 2026-27 and Medicare levy",
+          "url": "https://www.ato.gov.au/tax-rates-and-codes/tax-rates-australian-residents",
+          "observed": "2026-07-01",
+          "represents": "Resident income tax at the sourced gross plus the 2% Medicare levy. No Medicare levy surcharge or offsets."
+        },
+        "fx": {
+          "name": "Federal Reserve H.10 foreign exchange rates",
+          "url": "https://www.federalreserve.gov/releases/H10/Current/",
+          "observed": "2026-12-24",
+          "represents": "Noon buying rates. USD per foreign currency for AUD, EUR, and GBP; foreign currency per USD otherwise."
+        }
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 16,
-      "id": "berlin",
-      "city": "Berlin",
-      "country": "Germany",
-      "region": "europe",
-      "currency": "EUR",
-      "fxPerUsd": 0.92,
-      "benchmarkGrossUsd": 68000,
-      "effectiveTaxPct": 38.6,
-      "monthlyNetUsd": 3479,
-      "realHourlyUsd": 20.07,
-      "central1brRentUsd": 1420,
-      "nonRentLivingUsd": 1160,
-      "rentWorkHoursPerMonth": 70.8,
-      "rentShareOfNetPct": 41,
-      "monthlySurplusUsd": 899,
-      "rentSqueezeScore": 65
-    },
-    {
-      "rank": 17,
+      "measuredRank": 10,
+      "evidenceStatus": "measured",
       "id": "nyc",
       "city": "New York City",
       "country": "United States",
       "region": "us",
       "currency": "USD",
       "fxPerUsd": 1,
-      "benchmarkGrossUsd": 118000,
-      "effectiveTaxPct": 31.2,
-      "monthlyNetUsd": 6765,
-      "realHourlyUsd": 39.03,
-      "central1brRentUsd": 3350,
+      "rentLocal": 2729,
+      "benchmarkGrossUsd": 104809,
+      "effectiveTaxPct": 29.6,
+      "monthlyNetUsd": 6149,
+      "realHourlyUsd": 35.48,
+      "canonicalRentUsd": 2729,
+      "central1brRentUsd": 2729,
       "nonRentLivingUsd": 1750,
-      "rentWorkHoursPerMonth": 85.8,
-      "rentShareOfNetPct": 50,
-      "monthlySurplusUsd": 1665,
-      "rentSqueezeScore": 63
+      "rentWorkHoursPerMonth": 76.9,
+      "rentShareOfNetPct": 44,
+      "monthlySurplusUsd": 1670,
+      "rentSqueezeScore": 69,
+      "sources": {
+        "rent": {
+          "name": "HUD Fair Market Rents FY2027",
+          "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+          "observed": "2026-10-01",
+          "represents": "New York, NY HUD Metro FMR Area one-bedroom Fair Market Rent, 40th percentile gross rent including a utility allowance."
+        },
+        "pay": {
+          "name": "BLS Quarterly Census of Employment and Wages",
+          "url": "https://data.bls.gov/cew/data/api/2025/a/area/C3562.csv",
+          "observed": "2025",
+          "represents": "New York-Newark-Jersey City, NY-NJ-PA average annual pay, all ownerships and industries."
+        },
+        "tax": {
+          "name": "IRS Rev. Proc. 2025-32 and the site US payroll model",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "observed": "2026",
+          "represents": "Single-filer federal income tax, Social Security, and Medicare, plus the modeled state or local schedule for that metro. Effective rate equals modeled deductions divided by QCEW average annual pay."
+        },
+        "fx": null
+      },
+      "scenarioNote": null
     },
     {
-      "rank": 18,
+      "measuredRank": 11,
+      "evidenceStatus": "measured",
+      "id": "la",
+      "city": "Los Angeles",
+      "country": "United States",
+      "region": "us",
+      "currency": "USD",
+      "fxPerUsd": 1,
+      "rentLocal": 2402,
+      "benchmarkGrossUsd": 85753,
+      "effectiveTaxPct": 24.8,
+      "monthlyNetUsd": 5371,
+      "realHourlyUsd": 30.99,
+      "canonicalRentUsd": 2402,
+      "central1brRentUsd": 2402,
+      "nonRentLivingUsd": 1620,
+      "rentWorkHoursPerMonth": 77.5,
+      "rentShareOfNetPct": 45,
+      "monthlySurplusUsd": 1349,
+      "rentSqueezeScore": 65,
+      "sources": {
+        "rent": {
+          "name": "HUD Fair Market Rents FY2027",
+          "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2027/FY2027_FMR_Schedule.pdf",
+          "observed": "2026-10-01",
+          "represents": "Los Angeles-Long Beach-Glendale, CA HUD Metro FMR Area one-bedroom Fair Market Rent."
+        },
+        "pay": {
+          "name": "BLS Quarterly Census of Employment and Wages",
+          "url": "https://data.bls.gov/cew/data/api/2025/a/area/C3108.csv",
+          "observed": "2025",
+          "represents": "Los Angeles-Long Beach-Anaheim, CA average annual pay, all ownerships and industries."
+        },
+        "tax": {
+          "name": "IRS Rev. Proc. 2025-32 and the site US payroll model",
+          "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+          "observed": "2026",
+          "represents": "Single-filer federal income tax, Social Security, and Medicare, plus the modeled state or local schedule for that metro. Effective rate equals modeled deductions divided by QCEW average annual pay."
+        },
+        "fx": null
+      },
+      "scenarioNote": null
+    },
+    {
+      "measuredRank": 12,
+      "evidenceStatus": "measured",
       "id": "london",
       "city": "London",
       "country": "United Kingdom",
       "region": "europe",
       "currency": "GBP",
-      "fxPerUsd": 0.79,
-      "benchmarkGrossUsd": 78000,
-      "effectiveTaxPct": 29.5,
-      "monthlyNetUsd": 4583,
-      "realHourlyUsd": 26.44,
-      "central1brRentUsd": 2520,
+      "fxPerUsd": 0.7811889696117491,
+      "rentLocal": 1600,
+      "benchmarkGrossUsd": 68015,
+      "effectiveTaxPct": 22.1,
+      "monthlyNetUsd": 4414,
+      "realHourlyUsd": 25.46,
+      "canonicalRentUsd": 2048,
+      "central1brRentUsd": 2048,
       "nonRentLivingUsd": 1420,
-      "rentWorkHoursPerMonth": 95.3,
-      "rentShareOfNetPct": 55,
-      "monthlySurplusUsd": 643,
-      "rentSqueezeScore": 48
+      "rentWorkHoursPerMonth": 80.4,
+      "rentShareOfNetPct": 46,
+      "monthlySurplusUsd": 946,
+      "rentSqueezeScore": 60,
+      "sources": {
+        "rent": {
+          "name": "ONS private rental market in London",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/adhocs/3389privaterentalmarketinlondonapril2025tomarch2026",
+          "observed": "2026-03",
+          "represents": "London one-bedroom median private rent of £1,600, April 2025 to March 2026, published 27 April 2026."
+        },
+        "pay": {
+          "name": "ONS ASHE Table 7.7a, 2026 provisional",
+          "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/placeofworkbylocalauthorityashetable7",
+          "observed": "2026",
+          "represents": "London workplace full-time median gross annual pay."
+        },
+        "tax": {
+          "name": "GOV.UK Income Tax rates and National Insurance contribution rates, 2026 to 2027",
+          "url": "https://www.gov.uk/national-insurance-rates-letters",
+          "observed": "2026-04-06",
+          "represents": "England personal allowance £12,570, basic rate 20% and higher rate 40%, and category A employee National Insurance of 8% from £12,584 to £50,284 and 2% above. No pension contribution is deducted. Income-tax bands: https://www.gov.uk/income-tax-rates"
+        },
+        "fx": {
+          "name": "Federal Reserve H.10 foreign exchange rates",
+          "url": "https://www.federalreserve.gov/releases/H10/Current/",
+          "observed": "2026-12-24",
+          "represents": "Noon buying rates. USD per foreign currency for AUD, EUR, and GBP; foreign currency per USD otherwise."
+        }
+      },
+      "scenarioNote": null
+    },
+    {
+      "measuredRank": null,
+      "evidenceStatus": "scenario",
+      "id": "berlin",
+      "city": "Berlin",
+      "country": "Germany",
+      "region": "europe",
+      "currency": "EUR",
+      "fxPerUsd": 0.92,
+      "rentLocal": 1306,
+      "benchmarkGrossUsd": 68000,
+      "effectiveTaxPct": 38.6,
+      "monthlyNetUsd": 3479,
+      "realHourlyUsd": 20.07,
+      "canonicalRentUsd": 1420,
+      "central1brRentUsd": 1420,
+      "nonRentLivingUsd": 1160,
+      "rentWorkHoursPerMonth": 70.8,
+      "rentShareOfNetPct": 41,
+      "monthlySurplusUsd": 899,
+      "rentSqueezeScore": 65,
+      "sources": {
+        "rent": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Berlin stays a labeled scenario. The 2026 Mietspiegel publishes a median net cold rent per square metre, not a one-bedroom monthly rent."
+        },
+        "pay": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Berlin stays a labeled scenario. The 2026 Mietspiegel publishes a median net cold rent per square metre, not a one-bedroom monthly rent."
+        },
+        "tax": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Berlin stays a labeled scenario. The 2026 Mietspiegel publishes a median net cold rent per square metre, not a one-bedroom monthly rent."
+        },
+        "fx": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Berlin stays a labeled scenario. The 2026 Mietspiegel publishes a median net cold rent per square metre, not a one-bedroom monthly rent."
+        }
+      },
+      "scenarioNote": "Berlin stays a labeled scenario. The 2026 Mietspiegel publishes a median net cold rent per square metre, not a one-bedroom monthly rent."
+    },
+    {
+      "measuredRank": null,
+      "evidenceStatus": "scenario",
+      "id": "osaka",
+      "city": "Osaka",
+      "country": "Japan",
+      "region": "asia",
+      "currency": "JPY",
+      "fxPerUsd": 150,
+      "rentLocal": 97500,
+      "benchmarkGrossUsd": 44000,
+      "effectiveTaxPct": 22.8,
+      "monthlyNetUsd": 2831,
+      "realHourlyUsd": 16.33,
+      "canonicalRentUsd": 650,
+      "central1brRentUsd": 650,
+      "nonRentLivingUsd": 830,
+      "rentWorkHoursPerMonth": 39.8,
+      "rentShareOfNetPct": 23,
+      "monthlySurplusUsd": 1351,
+      "rentSqueezeScore": 88,
+      "sources": {
+        "rent": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Osaka stays a labeled scenario because the official rent file and the prefecture wage chart were not verified from the official source."
+        },
+        "pay": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Osaka stays a labeled scenario because the official rent file and the prefecture wage chart were not verified from the official source."
+        },
+        "tax": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Osaka stays a labeled scenario because the official rent file and the prefecture wage chart were not verified from the official source."
+        },
+        "fx": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Osaka stays a labeled scenario because the official rent file and the prefecture wage chart were not verified from the official source."
+        }
+      },
+      "scenarioNote": "Osaka stays a labeled scenario because the official rent file and the prefecture wage chart were not verified from the official source."
+    },
+    {
+      "measuredRank": null,
+      "evidenceStatus": "scenario",
+      "id": "singapore",
+      "city": "Singapore",
+      "country": "Singapore",
+      "region": "asia",
+      "currency": "SGD",
+      "fxPerUsd": 1.33,
+      "rentLocal": 3259,
+      "benchmarkGrossUsd": 82000,
+      "effectiveTaxPct": 13.5,
+      "monthlyNetUsd": 5911,
+      "realHourlyUsd": 34.1,
+      "canonicalRentUsd": 2450,
+      "central1brRentUsd": 2450,
+      "nonRentLivingUsd": 1380,
+      "rentWorkHoursPerMonth": 71.8,
+      "rentShareOfNetPct": 41,
+      "monthlySurplusUsd": 2081,
+      "rentSqueezeScore": 76,
+      "sources": {
+        "rent": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Singapore stays a labeled scenario. MOM publishes median pay, but HDB one-room medians are suppressed and URA does not publish one islandwide one-bedroom unit rent."
+        },
+        "pay": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Singapore stays a labeled scenario. MOM publishes median pay, but HDB one-room medians are suppressed and URA does not publish one islandwide one-bedroom unit rent."
+        },
+        "tax": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Singapore stays a labeled scenario. MOM publishes median pay, but HDB one-room medians are suppressed and URA does not publish one islandwide one-bedroom unit rent."
+        },
+        "fx": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Singapore stays a labeled scenario. MOM publishes median pay, but HDB one-room medians are suppressed and URA does not publish one islandwide one-bedroom unit rent."
+        }
+      },
+      "scenarioNote": "Singapore stays a labeled scenario. MOM publishes median pay, but HDB one-room medians are suppressed and URA does not publish one islandwide one-bedroom unit rent."
+    },
+    {
+      "measuredRank": null,
+      "evidenceStatus": "scenario",
+      "id": "taipei",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "region": "asia",
+      "currency": "TWD",
+      "fxPerUsd": 32,
+      "rentLocal": 22720,
+      "benchmarkGrossUsd": 39000,
+      "effectiveTaxPct": 14.2,
+      "monthlyNetUsd": 2789,
+      "realHourlyUsd": 16.09,
+      "canonicalRentUsd": 710,
+      "central1brRentUsd": 710,
+      "nonRentLivingUsd": 780,
+      "rentWorkHoursPerMonth": 44.1,
+      "rentShareOfNetPct": 25,
+      "monthlySurplusUsd": 1299,
+      "rentSqueezeScore": 86,
+      "sources": {
+        "rent": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Taipei stays a labeled scenario. DGBAS publishes Taipei full-time median pay, but the verified official rent series is a per-ping standard rent, not a one-bedroom monthly rent."
+        },
+        "pay": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Taipei stays a labeled scenario. DGBAS publishes Taipei full-time median pay, but the verified official rent series is a per-ping standard rent, not a one-bedroom monthly rent."
+        },
+        "tax": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Taipei stays a labeled scenario. DGBAS publishes Taipei full-time median pay, but the verified official rent series is a per-ping standard rent, not a one-bedroom monthly rent."
+        },
+        "fx": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Taipei stays a labeled scenario. DGBAS publishes Taipei full-time median pay, but the verified official rent series is a per-ping standard rent, not a one-bedroom monthly rent."
+        }
+      },
+      "scenarioNote": "Taipei stays a labeled scenario. DGBAS publishes Taipei full-time median pay, but the verified official rent series is a per-ping standard rent, not a one-bedroom monthly rent."
+    },
+    {
+      "measuredRank": null,
+      "evidenceStatus": "scenario",
+      "id": "tokyo",
+      "city": "Tokyo",
+      "country": "Japan",
+      "region": "asia",
+      "currency": "JPY",
+      "fxPerUsd": 150,
+      "rentLocal": 144000,
+      "benchmarkGrossUsd": 52000,
+      "effectiveTaxPct": 24.4,
+      "monthlyNetUsd": 3276,
+      "realHourlyUsd": 18.9,
+      "canonicalRentUsd": 960,
+      "central1brRentUsd": 960,
+      "nonRentLivingUsd": 920,
+      "rentWorkHoursPerMonth": 50.8,
+      "rentShareOfNetPct": 29,
+      "monthlySurplusUsd": 1396,
+      "rentSqueezeScore": 82,
+      "sources": {
+        "rent": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Tokyo stays a labeled scenario. The official 2023 Housing and Land Survey rent table and the Osaka prefecture wage were not verified from the official file in this edition. MHLW reports Tokyo scheduled cash earnings of ¥418,300 in June 2025, but that wage is not used while the rent input remains unverified."
+        },
+        "pay": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Tokyo stays a labeled scenario. The official 2023 Housing and Land Survey rent table and the Osaka prefecture wage were not verified from the official file in this edition. MHLW reports Tokyo scheduled cash earnings of ¥418,300 in June 2025, but that wage is not used while the rent input remains unverified."
+        },
+        "tax": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Tokyo stays a labeled scenario. The official 2023 Housing and Land Survey rent table and the Osaka prefecture wage were not verified from the official file in this edition. MHLW reports Tokyo scheduled cash earnings of ¥418,300 in June 2025, but that wage is not used while the rent input remains unverified."
+        },
+        "fx": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Tokyo stays a labeled scenario. The official 2023 Housing and Land Survey rent table and the Osaka prefecture wage were not verified from the official file in this edition. MHLW reports Tokyo scheduled cash earnings of ¥418,300 in June 2025, but that wage is not used while the rent input remains unverified."
+        }
+      },
+      "scenarioNote": "Tokyo stays a labeled scenario. The official 2023 Housing and Land Survey rent table and the Osaka prefecture wage were not verified from the official file in this edition. MHLW reports Tokyo scheduled cash earnings of ¥418,300 in June 2025, but that wage is not used while the rent input remains unverified."
+    },
+    {
+      "measuredRank": null,
+      "evidenceStatus": "scenario",
+      "id": "zurich",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "region": "europe",
+      "currency": "CHF",
+      "fxPerUsd": 0.88,
+      "rentLocal": 2411,
+      "benchmarkGrossUsd": 126000,
+      "effectiveTaxPct": 23.4,
+      "monthlyNetUsd": 8043,
+      "realHourlyUsd": 46.4,
+      "canonicalRentUsd": 2740,
+      "central1brRentUsd": 2740,
+      "nonRentLivingUsd": 1980,
+      "rentWorkHoursPerMonth": 59.1,
+      "rentShareOfNetPct": 34,
+      "monthlySurplusUsd": 3323,
+      "rentSqueezeScore": 95,
+      "sources": {
+        "rent": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Zurich stays a labeled scenario for ranking. BFS publishes canton Zurich two-room net rent and the canton cites a median wage, but a complete cantonal income-tax input was not verified."
+        },
+        "pay": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Zurich stays a labeled scenario for ranking. BFS publishes canton Zurich two-room net rent and the canton cites a median wage, but a complete cantonal income-tax input was not verified."
+        },
+        "tax": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Zurich stays a labeled scenario for ranking. BFS publishes canton Zurich two-room net rent and the canton cites a median wage, but a complete cantonal income-tax input was not verified."
+        },
+        "fx": {
+          "name": "Napoleon Kim scenario input",
+          "url": "https://napoleonkim.com/data/#benchmark-inputs",
+          "observed": "2026-12-21",
+          "represents": "Zurich stays a labeled scenario for ranking. BFS publishes canton Zurich two-room net rent and the canton cites a median wage, but a complete cantonal income-tax input was not verified."
+        }
+      },
+      "scenarioNote": "Zurich stays a labeled scenario for ranking. BFS publishes canton Zurich two-room net rent and the canton cites a median wage, but a complete cantonal income-tax input was not verified."
     }
   ]
 }
